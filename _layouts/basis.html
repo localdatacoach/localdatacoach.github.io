@@ -1,0 +1,33 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'en' -%}{%- assign ander = 'nl' -%}{%- else -%}{%- assign ander = 'en' -%}{%- endif -%}
+{%- assign paginas = site.pages | where: "lang", page.lang -%}
+{%- assign vertaling = site.pages | where: "lang", ander | where: "ref", page.ref | first -%}
+<!doctype html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.kort | default: t.omschrijving }}">
+<meta name="theme-color" content="#8cc6ea">
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+<link rel="icon" href="{{ '/assets/beeld/icoon.svg' | relative_url }}" type="image/svg+xml">
+{% if vertaling %}<link rel="alternate" hreflang="{{ ander }}" href="{{ vertaling.url | relative_url }}">{% endif %}
+<link rel="stylesheet" href="{{ '/assets/stijl.css' | relative_url }}">
+</head>
+<body class="{{ page.ref }}">
+<a class="spring" href="#inhoud">{{ t.naar_inhoud }}</a>
+<header class="balk">
+{% assign p = paginas | where: "ref", "home" | first %}<a class="merk" href="{{ p.url | relative_url }}"><img src="{{ '/assets/beeld/icoon.svg' | relative_url }}" alt="" width="36" height="36">{{ site.title }}</a>
+<nav>{% assign lijst = "privacy,terms" | split: "," %}{% for r in lijst %}{% assign p = paginas | where: "ref", r | first %}<a href="{{ p.url | relative_url }}"{% if page.ref == r %} aria-current="page"{% endif %}>{{ t[r] }}</a>{% endfor %}{% if vertaling %}<a href="{{ vertaling.url | relative_url }}" lang="{{ ander }}" hreflang="{{ ander }}">{{ t.andere_taal }}</a>{% endif %}</nav>
+</header>
+<main id="inhoud">
+{{ content }}
+</main>
+<footer>
+<p><a href="mailto:{{ site.contact }}">{{ site.contact }}</a></p>
+<nav>{% assign lijst = "home,privacy,pc,terms" | split: "," %}{% for r in lijst %}{% assign p = paginas | where: "ref", r | first %}<a href="{{ p.url | relative_url }}">{% if r == 'home' %}{{ t.menu_home }}{% else %}{{ t[r] }}{% endif %}</a>{% endfor %}</nav>
+<p class="klein">{{ t.merken }}</p>
+</footer>
+</body>
+</html>

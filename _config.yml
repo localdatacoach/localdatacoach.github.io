@@ -1,0 +1,5 @@
+# Instellingen van de website. Het adres hoeft hier niet in te staan.
+title: Local Data Coach
+# Contactadres dat op de hele voorpagina en onderaan elke pagina staat.
+contact: localdatacoach@outlook.com
+exclude: [LEESMIJ.md]

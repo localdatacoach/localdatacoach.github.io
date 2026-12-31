@@ -1,0 +1,72 @@
+---
+layout: basis
+---
+{% assign t = site.data[page.lang] %}{% assign paginas = site.pages | where: "lang", page.lang %}{% assign priv = paginas | where: "ref", "privacy" | first %}
+<section class="hero">
+<div class="hero-tekst">
+<h1>{{ t.kop }}</h1>
+<p>{{ t.intro }}</p>
+<p class="status">{{ t.status }}</p>
+</div>
+{% include tafereel.svg %}
+</section>
+
+<section class="schermen">
+<h2>{{ t.schermen_kop }}</h2>
+<ul class="rij">
+{% for s in t.schermen %}<li>
+<img src="{{ '/assets/beeld/app-' | append: s.beeld | append: '-' | append: page.lang | append: '.webp' | relative_url }}" alt="" width="640" height="1333" loading="lazy">
+<h3>{{ s.naam }}</h3>
+<p>{{ s.tekst }}</p>
+</li>{% endfor %}
+</ul>
+<p class="klein">{{ t.voorbeeld }}</p>
+</section>
+
+<section class="data">
+<div class="binnen">
+<h2>{{ t.data_kop }}</h2>
+<p class="lead">{{ t.data_intro }}</p>
+<ol class="banen">
+{% for s in t.stappen %}<li><h3>{{ s.kop }}</h3><p>{{ s.tekst }}</p></li>{% endfor %}
+</ol>
+<div class="claude"><p>{{ t.claude }}</p>
+<p><a class="knop" href="{{ priv.url | relative_url }}">{{ t.privacy_link }}</a></p></div>
+</div>
+</section>
+
+<section class="pc-deel">
+<div><h2>{{ t.pc_kop }}</h2><p>{{ t.pc_tekst }}</p></div>
+<img src="{{ '/assets/beeld/pc-week-' | append: page.lang | append: '.webp' | relative_url }}" alt="" width="1600" height="1075" loading="lazy">
+</section>
+
+<section class="lichaam">
+<div class="binnen">
+<img src="{{ '/assets/beeld/maatje-ziek.svg' | relative_url }}" alt="" width="180" height="249" loading="lazy">
+<div>
+<h2>{{ t.lichaam_kop }}</h2>
+<p class="lead">{{ t.lichaam_intro }}</p>
+<ul>
+{% for s in t.lichaam %}<li><h3>{{ s.kop }}</h3><p>{{ s.tekst }}</p></li>{% endfor %}
+</ul>
+<p class="nood">{{ t.nood }}</p>
+<p>{{ t.medisch }}</p>
+</div>
+</div>
+</section>
+
+<section class="weten">
+<div class="binnen">
+<h2>{{ t.weten_kop }}</h2>
+<dl>
+{% for w in t.weten %}<div><dt>{{ w.kop }}</dt><dd>{{ w.tekst }}</dd></div>{% endfor %}
+</dl>
+</div>
+</section>
+
+<section class="contact">
+<img src="{{ '/assets/beeld/maatje.svg' | relative_url }}" alt="" width="112" height="155" loading="lazy">
+<div><h2>{{ t.contact_kop }}</h2>
+<p>{{ t.contact_tekst }}</p>
+<p><a class="mail" href="mailto:{{ site.contact }}">{{ site.contact }}</a></p></div>
+</section>
