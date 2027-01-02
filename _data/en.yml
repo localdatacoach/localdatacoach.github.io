@@ -27,7 +27,7 @@ data_kop: "Your data never reaches us"
 data_intro: "We have no server and you do not create an account. So we cannot see your sports and health data."
 stappen:
   - kop: "Health Connect"
-    tekst: "The app reads your workouts, sleep and heart rate from Health Connect on your phone, if you allow it. You can also fill things in yourself."
+    tekst: "The app reads your workouts, sleep and heart rate from Health Connect on your phone, if you allow it. Data from your watch comes in the same way, if your watch's app puts it there. You can also fill things in yourself."
   - kop: "Your phone"
     tekst: "This is where the app makes your plan and keeps your data. You delete everything here with one button."
   - kop: "Your own PC"

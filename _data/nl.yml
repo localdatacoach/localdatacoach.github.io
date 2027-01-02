@@ -27,7 +27,7 @@ data_kop: "Je gegevens komen niet bij ons"
 data_intro: "We hebben geen server en je maakt geen account aan. We kunnen je sport- en gezondheidsgegevens dus niet zien."
 stappen:
   - kop: "Health Connect"
-    tekst: "De app leest je trainingen, slaap en hartslag uit Health Connect op je telefoon, als jij dat toestaat. Zelf invullen kan ook."
+    tekst: "De app leest je trainingen, slaap en hartslag uit Health Connect op je telefoon, als jij dat toestaat. Gegevens van je horloge komen ook zo binnen, als de app van je horloge ze daarin zet. Zelf invullen kan ook."
   - kop: "Je telefoon"
     tekst: "Hier maakt de app je schema en bewaart hij je gegevens. Je wist hier alles met één knop."
   - kop: "Je eigen pc"

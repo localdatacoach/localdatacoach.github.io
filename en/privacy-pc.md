@@ -7,7 +7,7 @@ kort: "What the dashboard on your PC does with your data."
 permalink: /en/privacy-pc/
 ---
 
-Last updated on 31 December 2026.
+Last updated on 2 January 2027.
 
 Your data is on your own PC and, if you link it, on your own phone. Local Data Coach has no server. We cannot see your sports and health data.
 
@@ -26,7 +26,7 @@ Local Data Coach is made by Melvin Brijs. For questions about your data, email [
 | How you feel, complaints, food, drink and your other Quick check-in answers | You, on your PC or phone | To adjust your training and track your daily goals |
 | An image, if you choose one as background or logo | You | The look of the dashboard |
 
-Some of this is health data. Which data you see depends on your watch and on what your phone sends. You choose what you link and fill in. The dashboard also works without this data, but then you see less.
+Some of this is health data. Which data you see depends on what your phone sends and what you fill in yourself. The dashboard does not connect to your watch or to its maker, and you do not need an API key. Data from your watch only comes in through Health Connect on your phone. You choose what you link and fill in. The dashboard also works without this data, but then you see less.
 
 We use this data only for your plan, your recovery and your progress. We do not sell it and do not use it for advertising or to assess your creditworthiness.
 
@@ -34,8 +34,8 @@ We use this data only for your plan, your recovery and your progress. We do not 
 
 If you link the app on your phone, your PC and phone exchange data over your own network. The connection is encrypted and only works with phones you link yourself.
 
-- **From your PC to your phone:** workouts with power per bike ride, sleep, sleep score, the sleep advice from your watch, HRV, resting heart rate, stress, steps, calories burned, minutes of brisk activity, VO2max, FTP, your calculated fitness, fatigue and form, predicted race times, your plan and goal, your races (with the distance, sport and advice for each race), advice and tips from the coach, your weekly overview, your strength log, your daily goals, your Quick check-in answers, how you feel, how you slept, complaints, date of birth, height, weight and maximum heart rate. Also the name of your PC, and whether Claude is connected on your PC (only yes or no).
-- **From your phone to your PC:** your Quick check-in answers, how you feel, complaints, how you slept, your strength log (exercise, weight and repetitions), your daily goals, changes to your plan, and workouts you add or tick off yourself, with the kilometres you fill in for them. Also your request to send a week of your plan to your watch, the time you filled in an answer, and the model of your phone.
+- **From your PC to your phone:** workouts, sleep, HRV, resting heart rate, steps, calories burned, your calculated fitness, fatigue and form, predicted race times, your plan and goal, your races (with the distance, sport and advice for each race), advice and tips from the coach, your weekly overview, your strength log, your daily goals, your Quick check-in answers, how you feel, how you slept, complaints, date of birth, height, weight and maximum heart rate. Also the name of your PC, and whether Claude is connected on your PC (only yes or no). Also your answers to the questions the coach uses to make your plan: your level, hours and training days, sports, swimming days, what you want to get better at, and whether you are healthy enough to train.
+- **From your phone to your PC:** your Quick check-in answers, how you feel, complaints, how you slept, your strength log (exercise, weight and repetitions), your daily goals, changes to your plan, and workouts you add or tick off yourself, with the kilometres you fill in for them. Also the time you filled in an answer and the model of your phone. Also which workouts you feel like doing and which not, which workout you choose yourself, and your answers to the questions the coach uses to make your plan: your level, hours and training days, sports, swimming days, what you want to get better at, and whether you are healthy enough to train.
 - **Only if you turn it on separately on your phone:** data from Health Connect. This is your workouts (type, start, end, duration, distance and average heart rate), your sleep per night, steps, calories burned, resting heart rate, HRV and weight, and the name of the app it comes from. The first time, it goes back one year at most.
 
 If you turn off sending on your phone, your PC deletes this data as soon as your phone can reach it. If you unlink on your phone or choose Delete everything there while your PC is off, the data stays on your PC. You then delete it on your PC yourself, under Connections.
@@ -46,13 +46,13 @@ You can unlink on your PC and on your phone.
 
 Claude is an AI assistant by Anthropic. You choose whether to link Claude. Without this link, something only goes to Anthropic if you paste or type it in Claude yourself and send it.
 
-If you link Claude, it can read your watch data, your plan, your answers, how you feel and your complaints. This includes what you filled in on your phone, and your data from Health Connect if your phone sends it. What Claude reads to answer you goes online to Anthropic. This can include health data. If you ask Claude to change something, it can also fill in your day, adjust your plan and put workouts in your calendar.
+If you link Claude, it can read your plan, your workouts, your answers, how you feel and your complaints. This includes what you filled in on your phone, and your data from Health Connect if your phone sends it. What Claude reads to answer you goes online to Anthropic. This can include health data. If you ask Claude to change something, it can also fill in your day and adjust your plan.
 
 If you no longer want this, click Unlink under Connections, Claude. This removes the link from the settings of the Claude app. You delete your conversations in Claude itself.
 
 Under Coach there is a button to chat with Claude. The first time you read a short explanation and agree to it. You type your question in Claude yourself. If you have linked Claude, the button opens the Claude app and Claude uses that link to read the data it needs to answer you.
 
-If you have not linked Claude, you can click Copy and open Claude. The dashboard then puts a readable text on your PC's clipboard. Only when you paste it into Claude yourself and send it does it go to Anthropic. The text contains your goal, races, schedule, training of the last four weeks, fitness, weight and complaints. Also your sleep, HRV, resting heart rate, stress, steps, coffee and screen time of the last fourteen days. Your name, date of birth and height are not in it. Other programs on your PC can sometimes read the clipboard too. Copy something else afterwards.
+If you have not linked Claude, you can click Copy and open Claude. The dashboard then puts a readable text on your PC's clipboard. Only when you paste it into Claude yourself and send it does it go to Anthropic. The text contains your goal, races, schedule, training of the last four weeks, fitness, weight and complaints. Also your sleep, HRV, resting heart rate, steps, coffee and screen time of the last fourteen days. Your name, date of birth and height are not in it. Other programs on your PC can sometimes read the clipboard too. Copy something else afterwards.
 
 Anthropic stores your conversation online. If you delete a conversation, Anthropic removes it from its systems within 30 days. If Claude is allowed to learn from your conversations, Anthropic can keep them for up to 5 years, without a direct link to you. There are exceptions, for example if the law requires it or in case of misuse. Read the current rules at privacy.claude.com. You must be 18 or older to use Claude.
 

@@ -7,7 +7,7 @@ kort: "What the Android app does with your data."
 permalink: /en/privacy/
 ---
 
-Last updated on 31 December 2026.
+Last updated on 2 January 2027.
 
 Your data is on your own phone and, if you link it, on your own PC. Local Data Coach has no server and you do not create an account. We cannot see your sports and health data.
 
@@ -22,7 +22,7 @@ Local Data Coach is made by Melvin Brijs. For questions about your data, email [
 | Workouts, distance and training load | Health Connect, your PC or you | To make and adjust your plan and show your progress |
 | Steps | Health Connect or your PC | Your daily goal and your weekly overview |
 | Calories burned | Health Connect or your PC | To show how much you burned |
-| Sleep | Health Connect, your PC or you | To show how well you have recovered and how much sleep your watch recommends (that advice comes through your PC) |
+| Sleep | Health Connect, your PC or you | To show how well you have recovered |
 | Heart rate, resting heart rate and heart rate variability (HRV) | Health Connect or your PC | To show your effort, fitness and recovery |
 | Weight | Health Connect, your PC or you | To show your weight |
 | Name | You | To address you |
@@ -30,8 +30,7 @@ Local Data Coach is made by Melvin Brijs. For questions about your data, email [
 | Goals, races and plan | Your PC or you | To make and track your plan |
 | How you feel, complaints, food, drink and your other Quick check-in answers | Your PC or you | To adjust your training and track your daily goals |
 | A photo, if you choose one as background | You | The background of the app |
-| Predicted race times from your watch (5 km to marathon) | Your PC | To show your predicted times |
-| Sleep score, stress, minutes of brisk activity, VO2max and cycling power (FTP) | Your PC | To show your recovery, fitness and daily goals |
+| Predicted race times, fitness, fatigue and form | Calculated from your workouts, on your phone or PC | To show your progress |
 | Strength log and daily goals | Your PC or you | To track your strength training and daily goals |
 
 Some of this data is health data. You choose what you share and fill in. The app also works without this data, but then you see less.
@@ -48,6 +47,8 @@ Health Connect is the part of Android that apps use to exchange health data. The
 - heart rate, resting heart rate and heart rate variability (HRV)
 - weight
 
+Do you have a sports watch? Then its data only reaches the app through Health Connect, if your watch's app puts it there. Our app does not connect to your watch or to its maker. You do not have to sign in for it and you do not need an API key.
+
 With your permission, the app also reads older data, up to one year back. That way you see your progress right away. If you have also linked your PC, the app shows the higher of the two numbers for steps and calories. The app only reads while it is open, not in the background. The app writes nothing to Health Connect.
 
 ## Reminder to fill in your day
@@ -62,8 +63,8 @@ You choose whether to link your phone to Local Data Coach on your PC. You then s
 
 After that, your phone and PC exchange data over your own network. The connection is encrypted and only works with the linked PC. Android requires the internet permission for this. The app never connects to a server of ours.
 
-- **From your PC to your phone:** workouts with power per bike ride, sleep, sleep score, the sleep advice from your watch, HRV, resting heart rate, stress, steps, calories burned, minutes of brisk activity, VO2max, FTP, your calculated fitness, fatigue and form, predicted race times, your plan and goal, your races (with the distance, sport and advice for each race), advice and tips from the coach, your weekly overview, your strength log, your daily goals, your Quick check-in answers, how you feel, how you slept, complaints, date of birth, height, weight and maximum heart rate. Also the name of your PC, and whether Claude is connected on your PC (only yes or no).
-- **From your phone to your PC:** your Quick check-in answers (such as coffee, alcohol, water, food, screen time and muscle soreness), how you feel, complaints, how you slept, your strength log (exercise, weight and repetitions), your daily goals, changes to your plan, and workouts you add or tick off yourself, with the kilometres you fill in for them. Also your request to send a week of your plan to your watch, the time you filled in an answer, and the model of your phone.
+- **From your PC to your phone:** workouts, sleep, HRV, resting heart rate, steps, calories burned, your calculated fitness, fatigue and form, predicted race times, your plan and goal, your races (with the distance, sport and advice for each race), advice and tips from the coach, your weekly overview, your strength log, your daily goals, your Quick check-in answers, how you feel, how you slept, complaints, date of birth, height, weight and maximum heart rate. Also the name of your PC, and whether Claude is connected on your PC (only yes or no). Also your answers to the questions the coach uses to make your plan: your level, hours and training days, sports, swimming days, what you want to get better at, and whether you are healthy enough to train.
+- **From your phone to your PC:** your Quick check-in answers (such as coffee, alcohol, water, food, screen time and muscle soreness), how you feel, complaints, how you slept, your strength log (exercise, weight and repetitions), your daily goals, changes to your plan, and workouts you add or tick off yourself, with the kilometres you fill in for them. Also the time you filled in an answer and the model of your phone. Also which workouts you feel like doing and which not, which workout you choose yourself, and your answers to the questions the coach uses to make your plan: your level, hours and training days, sports, swimming days, what you want to get better at, and whether you are healthy enough to train.
 - **Only if you turn it on separately, from your phone to your PC:** data from Health Connect. Read below which data this is.
 - **Not to your PC:** your name, the body details you fill in in the app and your background photo.
 
@@ -93,7 +94,7 @@ Under Coach there is a button that opens Claude, an AI assistant by Anthropic. Y
 If you want Claude to know your data, tap Copy and open Claude. The app then puts a readable text on your phone's clipboard and opens Claude. If you want to read the text beforehand, look under Settings, Help and information, Chat with Claude. You paste it into Claude yourself. Only when you send it there does it go to Anthropic. This is what it contains:
 
 - **About your sport:** your sport, level, goal and races with their names, the phases of your plan, your plan for this week and next week, your workouts from the last four weeks (date, sport, time, distance and heart rate), your hours per week and kilometres run over the last twelve weeks, and for each strength exercise the last weight with repetitions.
-- **About your fitness and health:** your fitness, fatigue and form, VO2max, FTP, the race times your watch predicts and your highest heart rate. Also your sleep, sleep score, HRV, resting heart rate, stress and steps from the last fourteen days, and your weight.
+- **About your fitness and health:** your fitness, fatigue and form, your predicted race times and your highest heart rate. Also your sleep, HRV, resting heart rate and steps from the last fourteen days, and your weight.
 - **What you filled in yourself:** how you feel, your complaints and your Quick check-in answers, such as coffee, alcohol, food, screen time, muscle soreness, energy and naps.
 - **What is not in it:** your name, your date of birth, your height and the titles of your workouts.
 
@@ -129,12 +130,9 @@ You choose where to save the file. If you choose online storage, such as Google 
 
 We receive nothing and pass nothing on. The app on your phone itself sends your sports and health data only to your own PC, and only if you link it. From your phone, only what you type or paste into Claude and send yourself goes to Anthropic.
 
-On your PC you can link other services yourself. What you filled in on your phone can also go there:
+On your PC you can link Claude by Anthropic yourself. What Claude reads on your PC to answer you goes to Anthropic. This can include what you filled in on your phone. It can include your complaints and how you feel, and your data from Health Connect if you send it to your PC. Without this link, nothing goes to Anthropic from your PC.
 
-- **The maker of your watch:** what you send from your PC, such as a workout. Or a week of your plan, if you ask for it on your phone. Your PC then passes it on.
-- **Claude, by Anthropic:** what Claude reads on your PC to answer you. This can include your complaints and how you feel, and your data from Health Connect if you send it to your PC. Without this link, nothing goes to Anthropic from your PC.
-
-Your watch's app and Health Connect also hold data about you themselves. All these services have their own privacy rules. They may store data outside the European Union.
+Your watch's app and Health Connect also hold data about you themselves. The maker of your watch receives nothing from us. All these services have their own privacy rules. They may store data outside the European Union.
 
 ## What do we receive?
 

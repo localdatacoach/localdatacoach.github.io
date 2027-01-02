@@ -7,7 +7,7 @@ kort: "Wat de Android-app met je gegevens doet."
 permalink: /privacy/
 ---
 
-Laatst bijgewerkt op 31 december 2026.
+Laatst bijgewerkt op 2 januari 2027.
 
 Je gegevens staan op je eigen telefoon en, als je die koppelt, op je eigen pc. Local Data Coach heeft geen server en je maakt geen account aan. Wij kunnen je sport- en gezondheidsgegevens niet zien.
 
@@ -22,7 +22,7 @@ Local Data Coach wordt gemaakt door Melvin Brijs. Voor vragen over je gegevens m
 | Trainingen, afstand en belasting | Health Connect, je pc of jijzelf | Je schema maken en aanpassen, je voortgang laten zien |
 | Stappen | Health Connect of je pc | Je dagdoel en je overzicht per week |
 | Verbrande calorieën | Health Connect of je pc | Laten zien hoeveel je hebt verbrand |
-| Slaap | Health Connect, je pc of jijzelf | Laten zien hoe je hersteld bent en hoeveel slaap je horloge aanraadt (dat advies komt via je pc) |
+| Slaap | Health Connect, je pc of jijzelf | Laten zien hoe je hersteld bent |
 | Hartslag, rusthartslag en hartslagvariatie (HRV) | Health Connect of je pc | Je inspanning, conditie en herstel laten zien |
 | Gewicht | Health Connect, je pc of jijzelf | Je gewicht laten zien |
 | Naam | Jijzelf | Je aanspreken |
@@ -30,8 +30,7 @@ Local Data Coach wordt gemaakt door Melvin Brijs. Voor vragen over je gegevens m
 | Doelen, wedstrijden en schema | Je pc of jijzelf | Je schema maken en bijhouden |
 | Hoe je je voelt, klachten, eten, drinken en andere antwoorden bij Even invullen | Je pc of jijzelf | Je training aanpassen en je dagdoelen bijhouden |
 | Een foto, als je die als achtergrond kiest | Jijzelf | De achtergrond van de app |
-| Verwachte looptijden van je horloge (5 km tot marathon) | Je pc | Je verwachte tijden laten zien |
-| Slaapscore, stress, minuten stevig bewegen, VO2max en fietsvermogen (FTP) | Je pc | Je herstel, conditie en dagdoelen laten zien |
+| Verwachte looptijden, fitheid, vermoeidheid en vorm | Berekend uit je trainingen, op je telefoon of pc | Je voortgang laten zien |
 | Krachtlog en dagdoelen | Je pc of jijzelf | Je krachttraining en dagdoelen bijhouden |
 
 Een deel van deze gegevens zijn gezondheidsgegevens. Je kiest zelf wat je deelt en invult. Zonder die gegevens werkt de app ook, maar dan zie je minder.
@@ -48,6 +47,8 @@ Health Connect is het onderdeel van Android waarmee apps gezondheidsgegevens uit
 - hartslag, rusthartslag en hartslagvariatie (HRV)
 - gewicht
 
+Heb je een sporthorloge? Dan komen de gegevens daarvan alleen via Health Connect in de app, als de app van je horloge ze daarin zet. Onze app maakt geen verbinding met je horloge of met de maker ervan. Je hoeft er niet voor in te loggen en je hebt geen API-sleutel nodig.
+
 Met jouw toestemming leest de app ook oudere gegevens, tot een jaar terug. Zo zie je meteen je voortgang. Heb je ook je pc gekoppeld, dan toont de app bij stappen en calorieën het hoogste getal van de twee. De app leest alleen als hij open is, niet op de achtergrond. De app schrijft niets in Health Connect.
 
 ## Herinnering om je dag in te vullen
@@ -62,8 +63,8 @@ Je kiest zelf of je je telefoon koppelt met Local Data Coach op je pc. Je scant 
 
 Daarna wisselen je telefoon en pc gegevens uit via je eigen netwerk. De verbinding is versleuteld en werkt alleen met de gekoppelde pc. Hiervoor heeft de app van Android toestemming nodig om internet te gebruiken. De app maakt nooit verbinding met een server van ons.
 
-- **Van je pc naar je telefoon:** trainingen met vermogen per fietsrit, slaap, slaapscore, het slaapadvies van je horloge, HRV, rusthartslag, stress, stappen, verbrande calorieën, minuten stevig bewegen, VO2max, FTP, je berekende fitheid, vermoeidheid en vorm, verwachte looptijden, je schema en doel, je wedstrijden (met per wedstrijd de afstand, de sport en het advies), adviezen en tips van de coach, je weekoverzicht, je krachtlog, je dagdoelen, je antwoorden bij Even invullen, hoe je je voelt, hoe je hebt geslapen, klachten, geboortedatum, lengte, gewicht en maximale hartslag. Ook de naam van je pc, en of Claude op je pc verbonden is (alleen ja of nee).
-- **Van je telefoon naar je pc:** je antwoorden bij Even invullen (zoals koffie, alcohol, water, eten, schermtijd en spierpijn), hoe je je voelt, klachten, hoe je hebt geslapen, je krachtlog (oefening, gewicht en herhalingen), je dagdoelen, wijzigingen in je schema en trainingen die je zelf toevoegt of afvinkt, met de kilometers die je daarbij invult. Ook je verzoek om een week van je schema naar je horloge te sturen, het tijdstip waarop je een antwoord invulde, en het model van je telefoon.
+- **Van je pc naar je telefoon:** trainingen, slaap, HRV, rusthartslag, stappen, verbrande calorieën, je berekende fitheid, vermoeidheid en vorm, verwachte looptijden, je schema en doel, je wedstrijden (met per wedstrijd de afstand, de sport en het advies), adviezen en tips van de coach, je weekoverzicht, je krachtlog, je dagdoelen, je antwoorden bij Even invullen, hoe je je voelt, hoe je hebt geslapen, klachten, geboortedatum, lengte, gewicht en maximale hartslag. Ook de naam van je pc, en of Claude op je pc verbonden is (alleen ja of nee). Ook je antwoorden op de vragen waarmee de coach je schema maakt: je niveau, uren en trainingsdagen, sporten, zwemdagen, waar je beter in wilt worden en of je gezond genoeg bent om te trainen.
+- **Van je telefoon naar je pc:** je antwoorden bij Even invullen (zoals koffie, alcohol, water, eten, schermtijd en spierpijn), hoe je je voelt, klachten, hoe je hebt geslapen, je krachtlog (oefening, gewicht en herhalingen), je dagdoelen, wijzigingen in je schema en trainingen die je zelf toevoegt of afvinkt, met de kilometers die je daarbij invult. Ook het tijdstip waarop je een antwoord invulde en het model van je telefoon. Ook in welke trainingen je zin hebt en in welke niet, welke training je zelf kiest, en je antwoorden op de vragen waarmee de coach je schema maakt: je niveau, uren en trainingsdagen, sporten, zwemdagen, waar je beter in wilt worden en of je gezond genoeg bent om te trainen.
 - **Alleen als je dat apart aanzet, van je telefoon naar je pc:** gegevens uit Health Connect. Lees hieronder welke dat zijn.
 - **Niet naar je pc:** je naam, de lichaamsgegevens die je in de app invult en je achtergrondfoto.
 
@@ -93,7 +94,7 @@ Bij Coach staat de knop Chat met Claude. Die opent Claude, een AI-assistent van 
 Wil je dat Claude je gegevens kent, tik dan op Kopieer en open Claude. De app zet dan een leesbare tekst op het klembord van je telefoon en opent Claude. Wil je de tekst vooraf lezen, kijk dan bij Instellingen, Hulp en informatie, Chat met Claude. Je plakt hem zelf in Claude. Pas als je hem daar verstuurt, gaat hij naar Anthropic. Dit staat erin:
 
 - **Over je sport:** je sport, niveau, doel en wedstrijden met hun naam, de periodes van je plan, je schema van deze en volgende week, je trainingen van de laatste vier weken (datum, sport, tijd, afstand en hartslag), je uren per week en gelopen kilometers van de laatste twaalf weken, en per krachtoefening het laatste gewicht met herhalingen.
-- **Over je conditie en gezondheid:** je fitheid, vermoeidheid en vorm, VO2max, FTP, de looptijden die je horloge verwacht en je hoogste hartslag. Ook je slaap, slaapscore, HRV, rusthartslag, stress en stappen van de laatste veertien dagen, en je gewicht.
+- **Over je conditie en gezondheid:** je fitheid, vermoeidheid en vorm, je verwachte looptijden en je hoogste hartslag. Ook je slaap, HRV, rusthartslag en stappen van de laatste veertien dagen, en je gewicht.
 - **Wat je zelf invulde:** hoe je je voelt, je klachten en je antwoorden bij Even invullen, zoals koffie, alcohol, eten, schermtijd, spierpijn, energie en dutjes.
 - **Wat er niet in staat:** je naam, je geboortedatum, je lengte en de titels van je trainingen.
 
@@ -129,12 +130,9 @@ Je kiest zelf waar je het bestand bewaart. Kies je een onlineopslag, zoals Googl
 
 Wij krijgen niets en geven niets door. De app op je telefoon stuurt je sport- en gezondheidsgegevens zelf alleen naar je eigen pc, en alleen als je die koppelt. Naar Anthropic gaat vanaf je telefoon alleen wat je zelf in Claude typt of plakt en verstuurt.
 
-Op je pc kun je zelf andere diensten koppelen. Daar kan ook naartoe gaan wat je op je telefoon hebt ingevuld:
+Op je pc kun je zelf Claude van Anthropic koppelen. Wat Claude op je pc leest om je te antwoorden, gaat naar Anthropic. Daar kan ook bij zitten wat je op je telefoon hebt ingevuld. Dat kunnen je klachten zijn en hoe je je voelt, en je gegevens uit Health Connect als je die naar je pc doorstuurt. Zonder deze koppeling gaat er vanaf je pc niets naar Anthropic.
 
-- **De maker van je horloge:** wat je op je pc doorstuurt, zoals een training. Of een week van je schema, als je daar op je telefoon om vraagt. Je pc stuurt die dan door.
-- **Claude, van Anthropic:** wat Claude op je pc leest om je te antwoorden. Dat kunnen ook je klachten zijn en hoe je je voelt, en je gegevens uit Health Connect als je die naar je pc doorstuurt. Zonder deze koppeling gaat er vanaf je pc niets naar Anthropic.
-
-De app van je horloge en Health Connect hebben zelf ook gegevens van je. Voor al deze diensten gelden hun eigen privacyregels. Ze kunnen gegevens buiten de Europese Unie bewaren.
+De app van je horloge en Health Connect hebben zelf ook gegevens van je. De maker van je horloge krijgt van ons niets. Voor al deze diensten gelden hun eigen privacyregels. Ze kunnen gegevens buiten de Europese Unie bewaren.
 
 ## Wat krijgen wij wel?
 
