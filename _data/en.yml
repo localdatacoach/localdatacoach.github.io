@@ -1,6 +1,7 @@
 # All texts of the home page in English.
 # Only change the text between the quotation marks and leave the rest.
 taal: "English"
+tafereel: "The Local Data Coach character swims, cycles and runs"
 omschrijving: "Training plan, recovery and progress for swimming, cycling, running and triathlons. All your data safe in one place: your own phone and PC."
 kop: "Your training data stored on your own device, and visible at a glance"
 intro: "All your data safe in one place. Local Data Coach makes your plan for swimming, cycling, running and triathlons and adjusts it to how you sleep, recover and feel. Everything is on your own phone and, if you like, on your own PC."
@@ -35,7 +36,7 @@ claude: "Want to discuss your training with Claude, the AI assistant by Anthropi
 privacy_link: "Read the privacy statement"
 
 pc_kop: "See the whole picture on your PC"
-pc_tekst: "The dashboard shows the same week on a large screen. You adjust your plan and your phone takes it over."
+pc_tekst: "The dashboard shows the same as the app, on a large screen. You adjust your plan and your phone takes it over."
 
 weten_kop: "Good to know"
 weten:

@@ -1,6 +1,7 @@
 # Alle teksten van de voorpagina in het Nederlands.
 # Pas alleen de tekst tussen de aanhalingstekens aan en laat de rest staan.
 taal: "Nederlands"
+tafereel: "Het poppetje van Local Data Coach zwemt, fietst en loopt hard"
 omschrijving: "Trainingsschema, herstel en voortgang voor zwemmen, fietsen, hardlopen en triatlons. Al je data veilig op één plek: je eigen telefoon en pc."
 kop: "De data van je trainingen opgeslagen op je eigen apparaat, en in één oogopslag zichtbaar"
 intro: "Al je data veilig op één plek. Local Data Coach maakt je schema voor zwemmen, fietsen, hardlopen en triatlons en past het aan op hoe je slaapt, herstelt en je voelt. Alles staat op je eigen telefoon en, als je wilt, op je eigen pc."
@@ -35,7 +36,7 @@ claude: "Wil je je training met Claude bespreken, de AI-assistent van Anthropic?
 privacy_link: "Lees de privacyverklaring"
 
 pc_kop: "Op je pc zie je het hele plaatje"
-pc_tekst: "Het dashboard toont dezelfde week op een groot scherm. Je past je schema aan en je telefoon neemt het over."
+pc_tekst: "Het dashboard toont hetzelfde als de app, op een groot scherm. Je past je schema aan en je telefoon neemt het over."
 
 weten_kop: "Goed om te weten"
 weten:
